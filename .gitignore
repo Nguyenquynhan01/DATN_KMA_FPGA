@@ -1,0 +1,33 @@
+# Vivado / Vitis temporary logs and journals
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.dmp
+*.backup.jou
+*.backup.log
+*.vcd
+*.vvp
+*.o
+*.d
+*.lock
+
+# Temporary & cache directories
+xsim.dir/
+.Xil/
+.rigel_lopper/
+**/xsim.dir/
+**/.Xil/
+**/.rigel_lopper/
+**/project_1.cache/
+**/project_1.hw/
+**/project_1.ip_user_files/
+**/_ide/logs/
+**/_ide/.wsdata/
+**/.cache/
+**/build/
+**/export/
+**/CMakeFiles/
+.ninja_deps
+.ninja_log

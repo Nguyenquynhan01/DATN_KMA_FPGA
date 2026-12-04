@@ -1,0 +1,512 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite ENTERPRISE license has been detected. Your current license is active and will expire on 27-dec-2026.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Nov 10 15:25:17 2026
+# Process ID         : 13692
+# Current directory  : C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.runs/design_1_riscv_soc_top_0_0_synth_1
+# Command line       : vivado.exe -log design_1_riscv_soc_top_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_riscv_soc_top_0_0.tcl
+# Log file           : C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.runs/design_1_riscv_soc_top_0_0_synth_1/design_1_riscv_soc_top_0_0.vds
+# Journal file       : C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.runs/design_1_riscv_soc_top_0_0_synth_1\vivado.jou
+# Running On         : DESKTOP-NNC4BEU
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12450H
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16870 MB
+# Swap memory        : 5100 MB
+# Total Virtual      : 21970 MB
+# Available Virtual  : 3266 MB
+#-----------------------------------------------------------
+ERROR: [Common 17-354] Could not open 'C' for writing.
+source design_1_riscv_soc_top_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:14 . Memory (MB): peak = 614.727 ; gain = 271.742
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/2026.1/Vivado/data/ip'.
+Command: synth_design -top design_1_riscv_soc_top_0_0 -part xc7z020clg400-2 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-2
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1560
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1422.289 ; gain = 575.941
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_riscv_soc_top_0_0' [c:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_riscv_soc_top_0_0/synth/design_1_riscv_soc_top_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'riscv_soc_top' [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/riscv_soc_top.v:14]
+	Parameter C_M_AXI_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_DATA_WIDTH bound to: 64 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'riscv_cpu' [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/riscv_cpu.v:18]
+INFO: [Synth 8-6155] done synthesizing module 'riscv_cpu' (0#1) [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/riscv_cpu.v:18]
+INFO: [Synth 8-6157] synthesizing module 'instruction_cache' [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/instruction_cache.v:11]
+INFO: [Synth 8-226] default block is never used [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/instruction_cache.v:87]
+INFO: [Synth 8-6155] done synthesizing module 'instruction_cache' (0#1) [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/instruction_cache.v:11]
+INFO: [Synth 8-6157] synthesizing module 'axi_master_bridge' [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/axi_master_bridge.v:13]
+	Parameter C_M_AXI_ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_DATA_WIDTH bound to: 64 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'axi_master_bridge' (0#1) [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/axi_master_bridge.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'riscv_soc_top' (0#1) [C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.srcs/sources_1/new/riscv_soc_top.v:14]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_riscv_soc_top_0_0' (0#1) [c:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_riscv_soc_top_0_0/synth/design_1_riscv_soc_top_0_0.v:53]
+INFO: [Synth 8-7129] Port cache_addr[3] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port cache_addr[2] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port cache_addr[1] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port cache_addr[0] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[63] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[62] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[61] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[60] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[59] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[58] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[57] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[56] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[55] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[54] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[53] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[52] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[51] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[50] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[49] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[48] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[47] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[46] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[45] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[44] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[43] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[42] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[41] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[40] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[39] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[38] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[37] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[36] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[35] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[34] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[33] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[32] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[31] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[30] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[29] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[28] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[27] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[26] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[25] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[24] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[23] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[22] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[21] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[20] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[19] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[18] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[17] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[16] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[15] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[14] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[13] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[12] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[11] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[10] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[9] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[8] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[7] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[6] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[5] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[4] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[3] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[2] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[1] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[0] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rresp[1] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rresp[0] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rlast in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rvalid in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_awready in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_wready in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_bresp[1] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_bresp[0] in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_bvalid in module axi_master_bridge is either unconnected or has no load
+INFO: [Synth 8-7129] Port cpu_pc_addr[1] in module instruction_cache is either unconnected or has no load
+INFO: [Synth 8-7129] Port cpu_pc_addr[0] in module instruction_cache is either unconnected or has no load
+INFO: [Synth 8-7129] Port d_mem_ready in module riscv_cpu is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1600.781 ; gain = 754.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1600.781 ; gain = 754.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1600.781 ; gain = 754.434
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.034 . Memory (MB): peak = 1600.781 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1644.293 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.116 . Memory (MB): peak = 1644.578 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1644.578 ; gain = 798.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1644.578 ; gain = 798.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1644.578 ; gain = 798.230
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'axi_master_bridge'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              STATE_IDLE |                              001 |                               00
+              STATE_WAIT |                              010 |                               01
+          STATE_COMPLETE |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'axi_master_bridge'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1644.578 ; gain = 798.230
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 2     
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 49    
+	                5 Bit    Registers := 5     
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 280   
++---RAMs : 
+	              32K Bit	(256 X 128 bit)          RAMs := 1     
+	               8K Bit	(256 X 32 bit)          RAMs := 1     
+	               5K Bit	(256 X 20 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 13    
+	   3 Input   32 Bit        Muxes := 2     
+	   4 Input   32 Bit        Muxes := 2     
+	  17 Input   32 Bit        Muxes := 4     
+	   8 Input    4 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 2     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 39    
+	   3 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlen[7] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlen[6] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlen[5] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlen[4] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlen[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlen[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlen[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlen[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arsize[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arsize[1] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arsize[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arburst[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arburst[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arlock driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arcache[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arcache[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arcache[1] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arcache[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arprot[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arprot[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arprot[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arqos[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arqos[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arqos[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_arqos[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[31] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[30] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[29] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[28] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[27] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[26] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[25] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[24] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[23] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[22] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[21] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[20] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[19] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[18] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[17] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[16] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[15] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[14] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[13] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[12] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[11] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[10] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[9] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[8] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[7] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[6] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[5] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[4] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awaddr[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlen[7] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlen[6] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlen[5] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlen[4] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlen[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlen[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlen[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlen[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awsize[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awsize[1] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awsize[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awburst[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awburst[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awlock driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awcache[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awcache[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awcache[1] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awcache[0] driven by constant 1
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awprot[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awprot[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awprot[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awqos[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awqos[2] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awqos[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awqos[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_awvalid driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[63] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[62] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[61] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[60] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[59] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[58] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[57] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[56] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[55] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[54] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[53] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[52] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[51] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[50] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[49] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[48] driven by constant 0
+INFO: [Synth 8-3917] design design_1_riscv_soc_top_0_0 has port m_axi_wdata[47] driven by constant 0
+INFO: [Common 17-14] Message 'Synth 8-3917' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-7129] Port cpu_pc_addr[1] in module instruction_cache is either unconnected or has no load
+INFO: [Synth 8-7129] Port cpu_pc_addr[0] in module instruction_cache is either unconnected or has no load
+INFO: [Synth 8-7129] Port d_mem_ready in module riscv_cpu is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[63] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[62] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[61] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[60] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[59] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[58] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[57] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[56] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[55] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[54] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[53] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[52] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[51] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[50] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[49] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[48] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port m_axi_rdata[47] in module design_1_riscv_soc_top_0_0 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:45 ; elapsed = 00:00:49 . Memory (MB): peak = 1760.930 ; gain = 914.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++---------------------------+-------------------------------+-----------+----------------------+------------------+
+|Module Name                | RTL Object                    | Inference | Size (Depth x Width) | Primitives       | 
++---------------------------+-------------------------------+-----------+----------------------+------------------+
+|design_1_riscv_soc_top_0_0 | inst/u_icache/tag_memory_reg  | Implied   | 256 x 20             | RAM256X1S x 20   | 
+|design_1_riscv_soc_top_0_0 | inst/u_icache/data_memory_reg | Implied   | 256 x 128            | RAM256X1S x 128  | 
+|design_1_riscv_soc_top_0_0 | inst/d_ram_reg                | Implied   | 256 x 32             | RAM256X1S x 32   | 
++---------------------------+-------------------------------+-----------+----------------------+------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:47 ; elapsed = 00:00:51 . Memory (MB): peak = 1760.930 ; gain = 914.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++---------------------------+-------------------------------+-----------+----------------------+------------------+
+|Module Name                | RTL Object                    | Inference | Size (Depth x Width) | Primitives       | 
++---------------------------+-------------------------------+-----------+----------------------+------------------+
+|design_1_riscv_soc_top_0_0 | inst/u_icache/tag_memory_reg  | Implied   | 256 x 20             | RAM256X1S x 20   | 
+|design_1_riscv_soc_top_0_0 | inst/u_icache/data_memory_reg | Implied   | 256 x 128            | RAM256X1S x 128  | 
+|design_1_riscv_soc_top_0_0 | inst/d_ram_reg                | Implied   | 256 x 32             | RAM256X1S x 32   | 
++---------------------------+-------------------------------+-----------+----------------------+------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:48 ; elapsed = 00:00:53 . Memory (MB): peak = 1760.930 ; gain = 914.582
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1921.590 ; gain = 1075.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1921.590 ; gain = 1075.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1921.590 ; gain = 1075.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1921.590 ; gain = 1075.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1921.590 ; gain = 1075.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1921.590 ; gain = 1075.242
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |CARRY4    |    81|
+|2     |LUT1      |    17|
+|3     |LUT2      |   145|
+|4     |LUT3      |    82|
+|5     |LUT4      |   315|
+|6     |LUT5      |   193|
+|7     |LUT6      |   880|
+|8     |MUXF7     |     8|
+|9     |MUXF8     |     4|
+|10    |RAM256X1S |    60|
+|11    |FDCE      |  1086|
+|12    |FDPE      |     4|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1921.590 ; gain = 1075.242
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:38 ; elapsed = 00:00:54 . Memory (MB): peak = 1921.590 ; gain = 1031.445
+Synthesis Optimization Complete : Time (s): cpu = 00:00:52 ; elapsed = 00:00:57 . Memory (MB): peak = 1922.613 ; gain = 1075.242
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'riscv_soc_top_0'...
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1934.672 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 153 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2031.691 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 60 instances were transformed.
+  RAM256X1S => RAM256X1S (MUXF7(x2), MUXF8, RAMS64E(x4)): 60 instances
+
+Synth Design complete | Checksum: fcfd5734
+INFO: [Common 17-83] Releasing license: Synthesis
+235 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:58 ; elapsed = 00:01:05 . Memory (MB): peak = 2031.711 ; gain = 1398.785
+INFO: [Coretcl 2-1174] Renamed 4 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 2031.711 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Admin/Desktop/DATN/CODE/project_1/project_1.runs/design_1_riscv_soc_top_0_0_synth_1/design_1_riscv_soc_top_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_riscv_soc_top_0_0_utilization_synth.rpt -pb design_1_riscv_soc_top_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Nov 10 15:26:43 2026...
